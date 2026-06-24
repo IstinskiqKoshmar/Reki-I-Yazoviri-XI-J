@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="RekiYazoviri.ConsoleApp/RekiYazoviri.ConsoleApp.csproj" />
+  <Project Path="RekiYazoviri.Data/RekiYazoviri.Data.csproj" />
+  <Project Path="RekiYazoviri.Domain/RekiYazoviri.Domain.csproj" />
+  <Project Path="RekiYazoviri.Services/RekiYazoviri.Services.csproj" />
+  <Project Path="RekiYazoviri.Tests/RekiYazoviri.Tests.csproj" />
+</Solution>
