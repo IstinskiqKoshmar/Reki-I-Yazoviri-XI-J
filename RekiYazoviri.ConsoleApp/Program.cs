@@ -58,10 +58,13 @@ public static class Program
 
             if (isRunning)
             {
-                Console.WriteLine();
-                Console.WriteLine("Натиснете Enter за продължение...");
-                Console.ReadLine();
-                Console.Clear();
+                if (!Console.IsInputRedirected && !Console.IsOutputRedirected)
+                {
+                    Console.WriteLine();
+                    Console.WriteLine("Натиснете Enter за продължение...");
+                    Console.ReadLine();
+                    Console.Clear();
+                }
             }
         }
     }
